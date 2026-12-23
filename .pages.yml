@@ -1,0 +1,762 @@
+media:
+  input: public/media
+  output: /media
+  extensions: [webp, jpg, jpeg, png, avif]
+content:
+  - name: site
+    label: نصوص الموقع
+    type: file
+    path: content/site.json
+    fields:
+      - name: ar
+        label: العربية
+        type: object
+        fields:
+          - name: dir
+            label: اتجاه (rtl/ltr)
+            type: string
+          - name: toggle
+            label: زر تبديل اللغة
+            type: string
+          - name: nav
+            label: قائمة التنقل
+            type: string
+            list: true
+          - name: intro
+            label: النبذة
+            type: string
+          - name: cta
+            label: زر التواصل
+            type: string
+          - name: services
+            label: الخدمات
+            type: string
+          - name: cards
+            label: الخدمات (بطاقات)
+            type: object
+            list: true
+            fields:
+              - name: t
+                label: الاسم
+                type: string
+              - name: s
+                label: الاسم بالإنجليزي
+                type: string
+              - name: d
+                label: الوصف
+                type: rich-text
+          - name: details
+            label: زر التفاصيل
+            type: string
+          - name: back
+            label: زر العودة
+            type: string
+          - name: inquiry
+            label: نموذج الاستفسار
+            type: string
+          - name: formName
+            label: حقل الاسم
+            type: string
+          - name: formEmail
+            label: حقل البريد
+            type: string
+          - name: formMsg
+            label: حقل الرسالة
+            type: string
+          - name: send
+            label: زر الإرسال
+            type: string
+          - name: formNote
+            label: ملاحظة تحت الفورم
+            type: text
+          - name: stats
+            label: الأرقام
+            type: string
+            list: true
+          - name: about
+            label: عن الشركة
+            type: string
+          - name: legal
+            label: الاسم القانوني
+            type: string
+          - name: legalTail
+            label: تكملة الاسم القانوني
+            type: string
+          - name: contact
+            label: تواصل
+            type: string
+          - name: email
+            label: البريد
+            type: string
+          - name: rights
+            label: حقوق النشر
+            type: string
+          - name: sent
+            label: رسالة النجاح
+            type: string
+          - name: close
+            label: إغلاق
+            type: string
+      - name: en
+        label: English
+        type: object
+        fields:
+          - name: dir
+            label: اتجاه (rtl/ltr)
+            type: string
+          - name: toggle
+            label: زر تبديل اللغة
+            type: string
+          - name: nav
+            label: قائمة التنقل
+            type: string
+            list: true
+          - name: intro
+            label: النبذة
+            type: string
+          - name: cta
+            label: زر التواصل
+            type: string
+          - name: services
+            label: الخدمات
+            type: string
+          - name: cards
+            label: الخدمات (بطاقات)
+            type: object
+            list: true
+            fields:
+              - name: t
+                label: الاسم
+                type: string
+              - name: s
+                label: الاسم بالإنجليزي
+                type: string
+              - name: d
+                label: الوصف
+                type: rich-text
+          - name: details
+            label: زر التفاصيل
+            type: string
+          - name: back
+            label: زر العودة
+            type: string
+          - name: inquiry
+            label: نموذج الاستفسار
+            type: string
+          - name: formName
+            label: حقل الاسم
+            type: string
+          - name: formEmail
+            label: حقل البريد
+            type: string
+          - name: formMsg
+            label: حقل الرسالة
+            type: string
+          - name: send
+            label: زر الإرسال
+            type: string
+          - name: formNote
+            label: ملاحظة تحت الفورم
+            type: text
+          - name: stats
+            label: الأرقام
+            type: string
+            list: true
+          - name: about
+            label: عن الشركة
+            type: string
+          - name: legal
+            label: الاسم القانوني
+            type: string
+          - name: legalTail
+            label: تكملة الاسم القانوني
+            type: string
+          - name: contact
+            label: تواصل
+            type: string
+          - name: email
+            label: البريد
+            type: string
+          - name: rights
+            label: حقوق النشر
+            type: string
+          - name: sent
+            label: رسالة النجاح
+            type: string
+          - name: close
+            label: إغلاق
+            type: string
+  - name: study
+    label: الدراسة بالخارج
+    type: file
+    path: content/study.json
+    fields:
+      - name: labels
+        label: عناوين الأقسام
+        type: object
+        fields:
+          - name: ar
+            label: العربية
+            type: object
+            fields:
+              - name: title
+                label: العنوان
+                type: string
+              - name: sub
+                label: العنوان الفرعي
+                type: string
+              - name: lead
+                label: العنوان الفرعي
+                type: string
+              - name: disc
+                label: تنبيه
+                type: text
+              - name: all
+                label: كل الدول
+                type: string
+              - name: tuition
+                label: الرسوم
+                type: string
+              - name: tba
+                label: قيد التأكيد
+                type: string
+              - name: cols
+                label: الأعمدة
+                type: string
+                list: true
+              - name: sample
+                label: نموذج
+                type: string
+              - name: empty
+                label: لا توجد نتائج
+                type: string
+              - name: formTitle
+                label: عنوان نموذج الطالب
+                type: string
+              - name: name
+                label: الاسم
+                type: string
+              - name: phone
+                label: الهاتف
+                type: string
+              - name: email
+                label: البريد
+                type: string
+              - name: nat
+                label: الجنسية
+                type: string
+              - name: country
+                label: الدولة
+                type: string
+              - name: level
+                label: المرحلة
+                type: string
+              - name: intake
+                label: موعد الالتحاق
+                type: string
+              - name: pick
+                label: اختيار
+                type: string
+              - name: levels
+                label: المراحل
+                type: string
+                list: true
+              - name: send
+                label: زر الإرسال
+                type: string
+              - name: note
+                label: ملاحظة
+                type: text
+          - name: en
+            label: English
+            type: object
+            fields:
+              - name: title
+                label: العنوان
+                type: string
+              - name: sub
+                label: العنوان الفرعي
+                type: string
+              - name: lead
+                label: العنوان الفرعي
+                type: string
+              - name: disc
+                label: تنبيه
+                type: text
+              - name: all
+                label: كل الدول
+                type: string
+              - name: tuition
+                label: الرسوم
+                type: string
+              - name: tba
+                label: قيد التأكيد
+                type: string
+              - name: cols
+                label: الأعمدة
+                type: string
+                list: true
+              - name: sample
+                label: نموذج
+                type: string
+              - name: empty
+                label: لا توجد نتائج
+                type: string
+              - name: formTitle
+                label: عنوان نموذج الطالب
+                type: string
+              - name: name
+                label: الاسم
+                type: string
+              - name: phone
+                label: الهاتف
+                type: string
+              - name: email
+                label: البريد
+                type: string
+              - name: nat
+                label: الجنسية
+                type: string
+              - name: country
+                label: الدولة
+                type: string
+              - name: level
+                label: المرحلة
+                type: string
+              - name: intake
+                label: موعد الالتحاق
+                type: string
+              - name: pick
+                label: اختيار
+                type: string
+              - name: levels
+                label: المراحل
+                type: string
+                list: true
+              - name: send
+                label: زر الإرسال
+                type: string
+              - name: note
+                label: ملاحظة
+                type: text
+      - name: programmes
+        label: البرامج
+        type: object
+        list: true
+        fields:
+          - name: country
+            label: الدولة
+            type: object
+            fields:
+              - name: ar
+                label: العربية
+                type: string
+              - name: en
+                label: English
+                type: string
+          - name: university
+            label: الجامعة
+            type: object
+            fields:
+              - name: ar
+                label: العربية
+                type: string
+              - name: en
+                label: English
+                type: string
+          - name: field
+            label: التخصص
+            type: object
+            fields:
+              - name: ar
+                label: العربية
+                type: string
+              - name: en
+                label: English
+                type: string
+          - name: entry
+            label: شروط القبول
+            type: object
+            fields:
+              - name: ar
+                label: العربية
+                type: string
+              - name: en
+                label: English
+                type: string
+  - name: tourism
+    label: صفحة التسويق السياحي
+    type: file
+    path: content/tourism.json
+    fields:
+      - name: intro
+        label: النبذة
+        type: object
+        fields:
+          - name: ar
+            label: العربية
+            type: object
+            fields:
+              - name: lead
+                label: العنوان الفرعي
+                type: string
+              - name: body
+                label: النص
+                type: rich-text
+          - name: en
+            label: English
+            type: object
+            fields:
+              - name: lead
+                label: العنوان الفرعي
+                type: string
+              - name: body
+                label: النص
+                type: rich-text
+      - name: images
+        label: الصور
+        type: object
+        list: true
+        fields:
+          - name: src
+            label: مسار الصورة
+            type: image
+          - name: cap
+            label: تعليق الصورة
+            type: object
+            fields:
+              - name: ar
+                label: العربية
+                type: string
+              - name: en
+                label: English
+                type: string
+      - name: steps
+        label: الخطوات
+        type: object
+        fields:
+          - name: ar
+            label: العربية
+            type: object
+            list: true
+            fields:
+              - name: t
+                label: الاسم
+                type: string
+              - name: d
+                label: الوصف
+                type: rich-text
+          - name: en
+            label: English
+            type: object
+            list: true
+            fields:
+              - name: t
+                label: الاسم
+                type: string
+              - name: d
+                label: الوصف
+                type: rich-text
+      - name: posts
+        label: المنشورات
+        type: object
+        list: true
+        fields:
+          - name: date
+            label: التاريخ
+            type: string
+          - name: tag
+            label: التصنيف
+            type: object
+            fields:
+              - name: ar
+                label: العربية
+                type: string
+              - name: en
+                label: English
+                type: string
+          - name: t
+            label: الاسم
+            type: object
+            fields:
+              - name: ar
+                label: العربية
+                type: string
+              - name: en
+                label: English
+                type: string
+          - name: d
+            label: الوصف
+            type: object
+            fields:
+              - name: ar
+                label: العربية
+                type: string
+              - name: en
+                label: English
+                type: string
+      - name: subs
+        label: الخدمات الفرعية
+        type: object
+        fields:
+          - name: ar
+            label: العربية
+            type: object
+            list: true
+            fields:
+              - name: t
+                label: الاسم
+                type: string
+              - name: d
+                label: الوصف
+                type: rich-text
+          - name: en
+            label: English
+            type: object
+            list: true
+            fields:
+              - name: t
+                label: الاسم
+                type: string
+              - name: d
+                label: الوصف
+                type: rich-text
+      - name: labels
+        label: عناوين الأقسام
+        type: object
+        fields:
+          - name: ar
+            label: العربية
+            type: object
+            fields:
+              - name: images
+                label: الصور
+                type: string
+              - name: steps
+                label: الخطوات
+                type: string
+              - name: posts
+                label: المنشورات
+                type: string
+              - name: subs
+                label: الخدمات الفرعية
+                type: string
+              - name: ask
+                label: عنوان الاستفسار
+                type: string
+              - name: packages
+                label: باقات الفنادق
+                type: string
+              - name: pkgEmpty
+                label: نص الباقات الفارغة
+                type: string
+              - name: pkgName
+                label: اسم الباقة
+                type: string
+              - name: pkgPlace
+                label: المكان
+                type: string
+              - name: pkgNights
+                label: الليالي
+                type: string
+              - name: pkgPrice
+                label: السعر
+                type: string
+              - name: pkgInc
+                label: يشمل
+                type: string
+              - name: pkgPhoto
+                label: صورة الباقة
+                type: string
+              - name: pkgAsk
+                label: زر طلب الباقة
+                type: string
+              - name: pkgPerNight
+                label: لليلة
+                type: string
+              - name: pkgPerPackage
+                label: للباقة
+                type: string
+          - name: en
+            label: English
+            type: object
+            fields:
+              - name: images
+                label: الصور
+                type: string
+              - name: steps
+                label: الخطوات
+                type: string
+              - name: posts
+                label: المنشورات
+                type: string
+              - name: subs
+                label: الخدمات الفرعية
+                type: string
+              - name: ask
+                label: عنوان الاستفسار
+                type: string
+              - name: packages
+                label: باقات الفنادق
+                type: string
+              - name: pkgEmpty
+                label: نص الباقات الفارغة
+                type: string
+              - name: pkgName
+                label: اسم الباقة
+                type: string
+              - name: pkgPlace
+                label: المكان
+                type: string
+              - name: pkgNights
+                label: الليالي
+                type: string
+              - name: pkgPrice
+                label: السعر
+                type: string
+              - name: pkgInc
+                label: يشمل
+                type: string
+              - name: pkgPhoto
+                label: صورة الباقة
+                type: string
+              - name: pkgAsk
+                label: زر طلب الباقة
+                type: string
+              - name: pkgPerNight
+                label: لليلة
+                type: string
+              - name: pkgPerPackage
+                label: للباقة
+                type: string
+      - name: packages
+        label: باقات الفنادق
+        type: string
+        list: true
+  - name: visa
+    label: صفحة التأشيرات
+    type: file
+    path: content/visa.json
+    fields:
+      - name: intro
+        label: النبذة
+        type: object
+        fields:
+          - name: ar
+            label: العربية
+            type: object
+            fields:
+              - name: lead
+                label: العنوان الفرعي
+                type: string
+              - name: body
+                label: النص
+                type: rich-text
+          - name: en
+            label: English
+            type: object
+            fields:
+              - name: lead
+                label: العنوان الفرعي
+                type: string
+              - name: body
+                label: النص
+                type: rich-text
+      - name: pillars
+        label: المحاور
+        type: object
+        fields:
+          - name: ar
+            label: العربية
+            type: object
+            list: true
+            fields:
+              - name: t
+                label: الاسم
+                type: string
+              - name: d
+                label: الوصف
+                type: rich-text
+          - name: en
+            label: English
+            type: object
+            list: true
+            fields:
+              - name: t
+                label: الاسم
+                type: string
+              - name: d
+                label: الوصف
+                type: rich-text
+      - name: steps
+        label: الخطوات
+        type: object
+        fields:
+          - name: ar
+            label: العربية
+            type: object
+            list: true
+            fields:
+              - name: t
+                label: الاسم
+                type: string
+              - name: d
+                label: الوصف
+                type: rich-text
+          - name: en
+            label: English
+            type: object
+            list: true
+            fields:
+              - name: t
+                label: الاسم
+                type: string
+              - name: d
+                label: الوصف
+                type: rich-text
+      - name: note
+        label: ملاحظة
+        type: object
+        fields:
+          - name: ar
+            label: العربية
+            type: string
+          - name: en
+            label: English
+            type: string
+      - name: labels
+        label: عناوين الأقسام
+        type: object
+        fields:
+          - name: ar
+            label: العربية
+            type: object
+            fields:
+              - name: subs
+                label: الخدمات الفرعية
+                type: string
+              - name: steps
+                label: الخطوات
+                type: string
+              - name: note
+                label: ملاحظة
+                type: text
+              - name: ask
+                label: عنوان الاستفسار
+                type: string
+          - name: en
+            label: English
+            type: object
+            fields:
+              - name: subs
+                label: الخدمات الفرعية
+                type: string
+              - name: steps
+                label: الخطوات
+                type: string
+              - name: note
+                label: ملاحظة
+                type: text
+              - name: ask
+                label: عنوان الاستفسار
+                type: string
