@@ -1,0 +1,120 @@
+{
+  "ar": {
+    "dir": "rtl",
+    "toggle": "English",
+    "nav": [
+      "خدماتنا",
+      "عن الشركة",
+      "تواصل"
+    ],
+    "intro": "شركة مصرية ذات مسؤولية محدودة. نقدم خدمات التسويق السياحي وخدمات الطلبة والخدمات الإلكترونية.",
+    "cta": "تواصل معنا",
+    "services": "الخدمات",
+    "cards": [
+      {
+        "t": "التسويق السياحي",
+        "s": "Tourism Marketing",
+        "d": "التسويق والترويج للفنادق والقرى السياحية والبرامج السياحية."
+      },
+      {
+        "t": "السياحة العلاجية",
+        "s": "Medical Tourism",
+        "d": "تنسيق الباقات العلاجية وحجوزات المستشفيات والمراكز العلاجية."
+      },
+      {
+        "t": "خدمات الطلبة",
+        "s": "Student Services",
+        "d": "الاستشارات والتسجيل لدراسة الطلبة بالخارج، من أول خطوة حتى تقديم الطلب."
+      },
+      {
+        "t": "الخدمات الإلكترونية",
+        "s": "E-Services & Digital Marketing",
+        "d": "التسويق الإلكتروني عبر الإنترنت وخدمات المواقع والبرمجيات."
+      },
+      {
+        "t": "خدمات التأشيرات",
+        "s": "Visa Services",
+        "d": "تجهيز ملف التأشيرة والأوراق والترجمات والحجوزات، مع تقييم للملف قبل التقديم."
+      }
+    ],
+    "details": "التفاصيل والاستفسار",
+    "back": "عودة إلى الرئيسية",
+    "inquiry": "نموذج الاستفسار",
+    "formName": "الاسم",
+    "formEmail": "بريدك الإلكتروني",
+    "formMsg": "رسالتك",
+    "send": "إرسال الاستفسار",
+    "formNote": "يفتح الإرسال تطبيق البريد لديك موجها إلى info@danaelsaid.com",
+    "stats": [
+      "مجالات خدمة",
+      "لغتان: عربي وإنجليزي"
+    ],
+    "about": "عن الشركة",
+    "legal": "الاسم القانوني",
+    "legalTail": "، شركة مصرية ذات مسؤولية محدودة",
+    "contact": "تواصل معنا",
+    "email": "البريد الإلكتروني",
+    "rights": "جميع الحقوق محفوظة.",
+    "sent": "تم إرسال استفسارك، هنرد عليك على بريدك.",
+    "close": "إغلاق"
+  },
+  "en": {
+    "dir": "ltr",
+    "toggle": "عربي",
+    "nav": [
+      "Services",
+      "About",
+      "Contact"
+    ],
+    "intro": "An Egyptian limited liability company offering tourism marketing, student services and e-services.",
+    "cta": "Contact us",
+    "services": "Services",
+    "cards": [
+      {
+        "t": "Tourism Marketing",
+        "s": "التسويق السياحي",
+        "d": "Marketing and promotion for hotels, tourist villages and tourism programs."
+      },
+      {
+        "t": "Medical Tourism",
+        "s": "السياحة العلاجية",
+        "d": "Coordinating treatment packages and bookings with hospitals and medical centers."
+      },
+      {
+        "t": "Student Services",
+        "s": "خدمات الطلبة",
+        "d": "Advice and registration for students who want to study abroad, from the first step to submitting the application."
+      },
+      {
+        "t": "E-Services & Digital Marketing",
+        "s": "الخدمات الإلكترونية",
+        "d": "Online marketing, website services and software."
+      },
+      {
+        "t": "Visa Services",
+        "s": "خدمات التأشيرات",
+        "d": "Preparing the visa file, documents, translations and bookings, with an assessment of the file before applying."
+      }
+    ],
+    "details": "Details & inquiry",
+    "back": "Back to home",
+    "inquiry": "Inquiry form",
+    "formName": "Your name",
+    "formEmail": "Your email",
+    "formMsg": "Your message",
+    "send": "Send inquiry",
+    "formNote": "Sending opens your mail app addressed to info@danaelsaid.com",
+    "stats": [
+      "service areas",
+      "languages: Arabic and English"
+    ],
+    "about": "About the company",
+    "legal": "Legal name",
+    "legalTail": ", an Egyptian limited liability company",
+    "contact": "Contact us",
+    "email": "Email",
+    "rights": "All rights reserved.",
+    "sent": "Your enquiry was sent. We will reply to your email.",
+    "close": "Close"
+  }
+}

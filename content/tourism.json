@@ -1,0 +1,219 @@
+{
+  "intro": {
+    "ar": {
+      "lead": "نسوّق لمقصدك السياحي باحتراف",
+      "body": "نساعد الفنادق والقرى السياحية ومنظمي البرامج على الوصول إلى العملاء المناسبين، من أول فكرة حتى استقبال الاستفسارات."
+    },
+    "en": {
+      "lead": "Professional marketing for your tourism destination",
+      "body": "We help hotels, resorts and programme organisers reach the right guests, from the first idea to incoming inquiries."
+    }
+  },
+  "images": [
+    {
+      "src": "/media/hero.webp",
+      "cap": {
+        "ar": "مقاصد سياحية",
+        "en": "Tourism destinations"
+      }
+    },
+    {
+      "src": "/media/bg-tourism.webp",
+      "cap": {
+        "ar": "برامج سياحية",
+        "en": "Tourism programmes"
+      }
+    },
+    {
+      "src": "/media/bg-students.webp",
+      "cap": {
+        "ar": "حملات ترويجية",
+        "en": "Promotional campaigns"
+      }
+    },
+    {
+      "src": "/media/sitebg.webp",
+      "cap": {
+        "ar": "فنادق وقرى سياحية",
+        "en": "Hotels and resorts"
+      }
+    },
+    {
+      "src": "/media/bg-medical.webp",
+      "cap": {
+        "ar": "تجارب ضيافة",
+        "en": "Hospitality experiences"
+      }
+    }
+  ],
+  "steps": {
+    "ar": [
+      {
+        "t": "التعارف وتحديد الهدف",
+        "d": "نفهم نشاطك وجمهورك والمقصد الذي تريد الترويج له."
+      },
+      {
+        "t": "خطة التسويق",
+        "d": "نضع خطة واضحة للقنوات والمحتوى والجدول الزمني."
+      },
+      {
+        "t": "إعداد المحتوى",
+        "d": "صور ونصوص وعروض تعرض المكان والبرنامج بأفضل شكل."
+      },
+      {
+        "t": "الإطلاق والترويج",
+        "d": "ننشر ونروّج عبر القنوات المناسبة للجمهور المستهدف."
+      },
+      {
+        "t": "المتابعة والتقرير",
+        "d": "نتابع الاستفسارات ونرسل تقريراً بالنتائج."
+      }
+    ],
+    "en": [
+      {
+        "t": "Discovery and goals",
+        "d": "We learn your business, your audience and the destination to promote."
+      },
+      {
+        "t": "Marketing plan",
+        "d": "A clear plan for channels, content and timeline."
+      },
+      {
+        "t": "Content preparation",
+        "d": "Photos, copy and offers that present the place and programme well."
+      },
+      {
+        "t": "Launch and promotion",
+        "d": "We publish and promote on the channels that fit your audience."
+      },
+      {
+        "t": "Follow-up and report",
+        "d": "We follow the inquiries and send a results report."
+      }
+    ]
+  },
+  "posts": [
+    {
+      "date": "2026-12",
+      "tag": {
+        "ar": "تحديث",
+        "en": "Update"
+      },
+      "t": {
+        "ar": "إضافة صفحة الخدمة",
+        "en": "Service page added"
+      },
+      "d": {
+        "ar": "هذه صفحة نموذجية، تُضاف هنا أخبار الخدمة وتحديثاتها.",
+        "en": "This is a model page. Service news and updates are added here."
+      }
+    },
+    {
+      "date": "2026-12",
+      "tag": {
+        "ar": "خبر",
+        "en": "News"
+      },
+      "t": {
+        "ar": "عنوان خبر جديد",
+        "en": "New post title"
+      },
+      "d": {
+        "ar": "مكان لنص قصير عن برنامج أو حملة أو مقصد جديد.",
+        "en": "A place for a short text about a new programme, campaign or destination."
+      }
+    },
+    {
+      "date": "2026-12",
+      "tag": {
+        "ar": "برنامج",
+        "en": "Programme"
+      },
+      "t": {
+        "ar": "برنامج سياحي جديد",
+        "en": "New tourism programme"
+      },
+      "d": {
+        "ar": "مكان لوصف برنامج جديد وما يتضمنه.",
+        "en": "A place to describe a new programme and what it includes."
+      }
+    }
+  ],
+  "subs": {
+    "ar": [
+      {
+        "t": "التسويق للفنادق",
+        "d": "ترويج الفنادق والإقامة وجذب الحجوزات."
+      },
+      {
+        "t": "التسويق للقرى السياحية",
+        "d": "تعريف بالقرى والمنتجعات وتجاربها."
+      },
+      {
+        "t": "البرامج والرحلات",
+        "d": "عرض وترويج البرامج السياحية والرحلات."
+      },
+      {
+        "t": "المحتوى والتصوير",
+        "d": "إعداد الصور والنصوص والمواد الترويجية."
+      }
+    ],
+    "en": [
+      {
+        "t": "Hotel marketing",
+        "d": "Promoting hotels and stays to attract bookings."
+      },
+      {
+        "t": "Resort marketing",
+        "d": "Presenting villages, resorts and their experiences."
+      },
+      {
+        "t": "Programmes and trips",
+        "d": "Presenting and promoting tourism programmes and trips."
+      },
+      {
+        "t": "Content and photography",
+        "d": "Photos, copy and promotional material."
+      }
+    ]
+  },
+  "labels": {
+    "ar": {
+      "images": "معرض الصور",
+      "steps": "كيف تعمل الخدمة",
+      "posts": "الأخبار والتحديثات",
+      "subs": "الخدمات الفرعية",
+      "ask": "استفسر عن هذه الخدمة",
+      "packages": "باكيدجات الفنادق والمنتجعات",
+      "pkgEmpty": "الهيكل جاهز. تُضاف الفنادق والأسعار بعد اعتمادها، وتظهر هنا بنفس الشكل.",
+      "pkgName": "اسم الفندق أو المنتجع",
+      "pkgPlace": "المكان",
+      "pkgNights": "عدد الليالي",
+      "pkgPrice": "السعر يظهر هنا",
+      "pkgInc": "الإقامة، الجلسات، الانتقالات، الوجبات",
+      "pkgPhoto": "مكان الصورة",
+      "pkgAsk": "استفسر عن الباكيدج",
+      "pkgPerNight": "الليلة",
+      "pkgPerPackage": "الباكيدج كامل"
+    },
+    "en": {
+      "images": "Gallery",
+      "steps": "How it works",
+      "posts": "News and updates",
+      "subs": "Sub-services",
+      "ask": "Ask about this service",
+      "packages": "Hotel and resort packages",
+      "pkgEmpty": "The layout is ready. Hotels and prices appear here in this shape once they are approved.",
+      "pkgName": "Hotel or resort name",
+      "pkgPlace": "Place",
+      "pkgNights": "Nights",
+      "pkgPrice": "Price appears here",
+      "pkgInc": "Stay, sessions, transfers, meals",
+      "pkgPhoto": "Photo slot",
+      "pkgAsk": "Ask about this package",
+      "pkgPerNight": "per night",
+      "pkgPerPackage": "whole package"
+    }
+  },
+  "packages": []
+}

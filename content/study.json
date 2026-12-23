@@ -1,0 +1,292 @@
+{
+  "labels": {
+    "ar": {
+      "title": "الدراسة بالخارج",
+      "sub": "الجامعات والبرامج",
+      "lead": "معلومات عن الجامعات والبرامج لمن يخطط للدراسة بالخارج. القائمة تُحدَّث تباعاً وتبدأ بأستراليا.",
+      "disc": "القائمة للاطلاع فقط، وDANA ELSAID ليست وكيلاً أو ممثلاً رسمياً لأي جامعة مذكورة. شروط القبول تُؤكَّد مع الجامعة قبل التقديم.",
+      "all": "كل الدول",
+      "tuition": "الرسوم السنوية",
+      "tba": "قيد التأكيد",
+      "cols": [
+        "الدولة",
+        "الجامعة",
+        "التخصص",
+        "شروط القبول"
+      ],
+      "sample": "نموذج",
+      "empty": "لا توجد برامج لهذه الدولة بعد.",
+      "formTitle": "استفسار طالب",
+      "name": "الاسم الكامل",
+      "phone": "رقم الهاتف",
+      "email": "البريد الإلكتروني",
+      "nat": "الجنسية",
+      "country": "الدولة المطلوبة",
+      "level": "المرحلة الدراسية",
+      "intake": "سنة / موعد الالتحاق",
+      "pick": "اختر",
+      "levels": [
+        "دبلوم",
+        "بكالوريوس",
+        "ماجستير",
+        "دكتوراه",
+        "لغة / تأسيسي"
+      ],
+      "send": "إرسال الاستفسار",
+      "note": "يفتح الإرسال تطبيق البريد لديك موجهاً إلى info@danaelsaid.com"
+    },
+    "en": {
+      "title": "Study abroad",
+      "sub": "Universities and programmes",
+      "lead": "Information on universities and programmes for students planning to study abroad. The list grows over time, starting with Australia.",
+      "disc": "This list is for information only. DANA ELSAID is not an agent or official representative of any listed university. Entry requirements are confirmed with the university before applying.",
+      "all": "All countries",
+      "tuition": "Annual tuition",
+      "tba": "Being confirmed",
+      "cols": [
+        "Country",
+        "University",
+        "Specialisation",
+        "Entry requirements"
+      ],
+      "sample": "Sample",
+      "empty": "No programmes for this country yet.",
+      "formTitle": "Student enquiry",
+      "name": "Full name",
+      "phone": "Phone number",
+      "email": "Email",
+      "nat": "Nationality",
+      "country": "Target country",
+      "level": "Target level",
+      "intake": "Year of intake",
+      "pick": "Select",
+      "levels": [
+        "Diploma",
+        "Bachelor",
+        "Master",
+        "PhD",
+        "Foundation / language"
+      ],
+      "send": "Send enquiry",
+      "note": "Sending opens your mail app addressed to info@danaelsaid.com"
+    }
+  },
+  "programmes": [
+    {
+      "country": {
+        "ar": "أستراليا",
+        "en": "Australia"
+      },
+      "university": {
+        "ar": "UNSW Sydney",
+        "en": "UNSW Sydney"
+      },
+      "field": {
+        "ar": "بكالوريوس تجارة",
+        "en": "Bachelor of Commerce"
+      },
+      "entry": {
+        "ar": "تُحدَّد شروط القبول بعد مراجعة شهادتك",
+        "en": "Entry requirements are set after reviewing your certificate"
+      }
+    },
+    {
+      "country": {
+        "ar": "أستراليا",
+        "en": "Australia"
+      },
+      "university": {
+        "ar": "Western Sydney University",
+        "en": "Western Sydney University"
+      },
+      "field": {
+        "ar": "بكالوريوس علوم حاسب",
+        "en": "Bachelor of Computer Science"
+      },
+      "entry": {
+        "ar": "تُحدَّد شروط القبول بعد مراجعة شهادتك",
+        "en": "Entry requirements are set after reviewing your certificate"
+      }
+    },
+    {
+      "country": {
+        "ar": "أستراليا",
+        "en": "Australia"
+      },
+      "university": {
+        "ar": "University of Sydney",
+        "en": "University of Sydney"
+      },
+      "field": {
+        "ar": "بكالوريوس تجارة",
+        "en": "Bachelor of Commerce"
+      },
+      "entry": {
+        "ar": "تُحدَّد شروط القبول بعد مراجعة شهادتك",
+        "en": "Entry requirements are set after reviewing your certificate"
+      }
+    },
+    {
+      "country": {
+        "ar": "أستراليا",
+        "en": "Australia"
+      },
+      "university": {
+        "ar": "Monash University",
+        "en": "Monash University"
+      },
+      "field": {
+        "ar": "بكالوريوس إدارة أعمال",
+        "en": "Bachelor of Business Administration"
+      },
+      "entry": {
+        "ar": "تُحدَّد شروط القبول بعد مراجعة شهادتك",
+        "en": "Entry requirements are set after reviewing your certificate"
+      }
+    },
+    {
+      "country": {
+        "ar": "أستراليا",
+        "en": "Australia"
+      },
+      "university": {
+        "ar": "Deakin University",
+        "en": "Deakin University"
+      },
+      "field": {
+        "ar": "بكالوريوس إدارة أعمال",
+        "en": "Bachelor of Business Administration"
+      },
+      "entry": {
+        "ar": "تُحدَّد شروط القبول بعد مراجعة شهادتك",
+        "en": "Entry requirements are set after reviewing your certificate"
+      }
+    },
+    {
+      "country": {
+        "ar": "أستراليا",
+        "en": "Australia"
+      },
+      "university": {
+        "ar": "Western Sydney University International College",
+        "en": "Western Sydney University International College"
+      },
+      "field": {
+        "ar": "سنة تأسيسية ودبلوم",
+        "en": "Foundation year and diploma"
+      },
+      "entry": {
+        "ar": "تُحدَّد شروط القبول بعد مراجعة شهادتك",
+        "en": "Entry requirements are set after reviewing your certificate"
+      }
+    },
+    {
+      "country": {
+        "ar": "أستراليا",
+        "en": "Australia"
+      },
+      "university": {
+        "ar": "Flinders University",
+        "en": "Flinders University"
+      },
+      "field": {
+        "ar": "بكالوريوس محاسبة",
+        "en": "Bachelor of Accounting"
+      },
+      "entry": {
+        "ar": "تُحدَّد شروط القبول بعد مراجعة شهادتك",
+        "en": "Entry requirements are set after reviewing your certificate"
+      }
+    },
+    {
+      "country": {
+        "ar": "أستراليا",
+        "en": "Australia"
+      },
+      "university": {
+        "ar": "Western Sydney University",
+        "en": "Western Sydney University"
+      },
+      "field": {
+        "ar": "بكالوريوس تجارة",
+        "en": "Bachelor of Commerce"
+      },
+      "entry": {
+        "ar": "تُحدَّد شروط القبول بعد مراجعة شهادتك",
+        "en": "Entry requirements are set after reviewing your certificate"
+      }
+    },
+    {
+      "country": {
+        "ar": "أستراليا",
+        "en": "Australia"
+      },
+      "university": {
+        "ar": "University of Technology Sydney (UTS)",
+        "en": "University of Technology Sydney (UTS)"
+      },
+      "field": {
+        "ar": "بكالوريوس إدارة أعمال",
+        "en": "Bachelor of Business Administration"
+      },
+      "entry": {
+        "ar": "تُحدَّد شروط القبول بعد مراجعة شهادتك",
+        "en": "Entry requirements are set after reviewing your certificate"
+      }
+    },
+    {
+      "country": {
+        "ar": "أستراليا",
+        "en": "Australia"
+      },
+      "university": {
+        "ar": "Monash College",
+        "en": "Monash College"
+      },
+      "field": {
+        "ar": "سنة تأسيسية قياسية",
+        "en": "Standard foundation year"
+      },
+      "entry": {
+        "ar": "تُحدَّد شروط القبول بعد مراجعة شهادتك",
+        "en": "Entry requirements are set after reviewing your certificate"
+      }
+    },
+    {
+      "country": {
+        "ar": "أستراليا",
+        "en": "Australia"
+      },
+      "university": {
+        "ar": "University of Wollongong",
+        "en": "University of Wollongong"
+      },
+      "field": {
+        "ar": "بكالوريوس إدارة أعمال",
+        "en": "Bachelor of Business Administration"
+      },
+      "entry": {
+        "ar": "تُحدَّد شروط القبول بعد مراجعة شهادتك",
+        "en": "Entry requirements are set after reviewing your certificate"
+      }
+    },
+    {
+      "country": {
+        "ar": "أستراليا",
+        "en": "Australia"
+      },
+      "university": {
+        "ar": "University of Newcastle",
+        "en": "University of Newcastle"
+      },
+      "field": {
+        "ar": "بكالوريوس إدارة أعمال",
+        "en": "Bachelor of Business Administration"
+      },
+      "entry": {
+        "ar": "تُحدَّد شروط القبول بعد مراجعة شهادتك",
+        "en": "Entry requirements are set after reviewing your certificate"
+      }
+    }
+  ]
+}

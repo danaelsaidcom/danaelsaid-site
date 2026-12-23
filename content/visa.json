@@ -1,0 +1,106 @@
+{
+  "intro": {
+    "ar": {
+      "lead": "تجهيز ملفات السفر والتأشيرات",
+      "body": "نساعدك على تجهيز ملف تأشيرتك بالشكل الذي تقبله السفارة: الأوراق، الترجمات المعتمدة، الحجوزات، وخطاب التغطية، مع تقييم صريح للملف قبل التقديم."
+    },
+    "en": {
+      "lead": "Travel and visa file preparation",
+      "body": "We help you put your visa file together in the form the embassy accepts: documents, certified translations, bookings and the cover letter, with a frank assessment of the file before you apply."
+    }
+  },
+  "pillars": {
+    "ar": [
+      {
+        "t": "تجهيز ملف التأشيرة كاملاً",
+        "d": "مراجعة الأوراق المطلوبة، الترجمات المعتمدة، الحجوزات، وخطاب التغطية، ثم ترتيب الملف بالشكل الذي تقبله السفارة."
+      },
+      {
+        "t": "استشارة قبل التقديم",
+        "d": "تقييم أولي لفرص القبول ونقاط الضعف في الملف قبل التقديم، مع خطة واضحة لتحسينه. لا نعد بنتيجة."
+      },
+      {
+        "t": "خدمات مساندة",
+        "d": "ترجمة معتمدة، تصديقات، وحجوزات فندقية وطيران قابلة للإلغاء."
+      }
+    ],
+    "en": [
+      {
+        "t": "Complete visa file preparation",
+        "d": "Reviewing the required documents, certified translations, bookings and the cover letter, then arranging the file in the form the embassy accepts."
+      },
+      {
+        "t": "Consultation before applying",
+        "d": "An early assessment of the file and its weak points before you apply, with a clear plan to improve it. We do not promise an outcome."
+      },
+      {
+        "t": "Support services",
+        "d": "Certified translation, attestations, and hotel and flight bookings that can be cancelled."
+      }
+    ]
+  },
+  "steps": {
+    "ar": [
+      {
+        "t": "الاستشارة والتقييم",
+        "d": "نقرأ ملفك وأوراقك، ونحدد ما يحتاج إلى تحسين قبل التقديم."
+      },
+      {
+        "t": "قائمة المستندات",
+        "d": "نعطيك قائمة بما هو مطلوب بالضبط، وما لديك وما ينقصك."
+      },
+      {
+        "t": "الترجمة والتصديقات",
+        "d": "ننسّق الترجمة المعتمدة والتصديقات المطلوبة لملفك."
+      },
+      {
+        "t": "الحجوزات وخطاب التغطية",
+        "d": "حجوزات فندق وطيران قابلة للإلغاء، وخطاب تغطية مكتوب لملفك."
+      },
+      {
+        "t": "تجميع الملف ومراجعته",
+        "d": "نرتّب الملف بالترتيب المطلوب، ونراجعه معك قبل التقديم."
+      }
+    ],
+    "en": [
+      {
+        "t": "Consultation and assessment",
+        "d": "We read your file and documents and point out what needs improving before you apply."
+      },
+      {
+        "t": "Document list",
+        "d": "You get the exact list of what is required, what you already have, and what is missing."
+      },
+      {
+        "t": "Translation and attestation",
+        "d": "We coordinate the certified translation and the attestations your file needs."
+      },
+      {
+        "t": "Bookings and cover letter",
+        "d": "Cancellable hotel and flight bookings, and a cover letter written for your file."
+      },
+      {
+        "t": "Assembly and review",
+        "d": "We arrange the file in the required order and go through it with you before you apply."
+      }
+    ]
+  },
+  "note": {
+    "ar": "نقدّم التجهيز والتقييم وترتيب الملف فقط. لا نضمن الحصول على تأشيرة، والقرار النهائي للجهة المختصة وحدها. أتعابنا هي أتعاب الخدمة فقط، وتُحدَّد بالجنيه المصري لكل ملف بعد التقييم. أما رسوم التأشيرة وأي رسوم حكومية أخرى فيدفعها مقدم الطلب مباشرة إلى الجهة المختصة.",
+    "en": "We prepare, assess and arrange the file only. We do not guarantee a visa; the decision rests with the competent authority alone. Our fees are service fees only, quoted in Egyptian pounds per file after the assessment. The visa fee and any other government fees are paid by the applicant directly to the authority."
+  },
+  "labels": {
+    "ar": {
+      "subs": "ما نقدمه",
+      "steps": "كيف نعمل",
+      "note": "قبل أن تبدأ",
+      "ask": "استفسر عن خدمات التأشيرات"
+    },
+    "en": {
+      "subs": "What we do",
+      "steps": "How we work",
+      "note": "Before you start",
+      "ask": "Ask about visa services"
+    }
+  }
+}
