@@ -760,3 +760,6 @@ content:
               - name: ask
                 label: عنوان الاستفسار
                 type: string
+settings:
+  content:
+    merge: true
