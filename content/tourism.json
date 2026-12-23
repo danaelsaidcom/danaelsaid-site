@@ -11,35 +11,35 @@
   },
   "images": [
     {
-      "src": "/media/hero.webp",
+      "src": "media/hero.webp",
       "cap": {
         "ar": "مقاصد سياحية",
         "en": "Tourism destinations"
       }
     },
     {
-      "src": "/media/bg-tourism.webp",
+      "src": "media/bg-tourism.webp",
       "cap": {
         "ar": "برامج سياحية",
         "en": "Tourism programmes"
       }
     },
     {
-      "src": "/media/bg-students.webp",
+      "src": "media/bg-students.webp",
       "cap": {
         "ar": "حملات ترويجية",
         "en": "Promotional campaigns"
       }
     },
     {
-      "src": "/media/sitebg.webp",
+      "src": "media/sitebg.webp",
       "cap": {
         "ar": "فنادق وقرى سياحية",
         "en": "Hotels and resorts"
       }
     },
     {
-      "src": "/media/bg-medical.webp",
+      "src": "media/bg-medical.webp",
       "cap": {
         "ar": "تجارب ضيافة",
         "en": "Hospitality experiences"
